@@ -49,7 +49,7 @@ const jsonLd = {
             <a class="text-link" href="#updates">{home.hero.secondary}</a>
           </div>
         </div>
-        <!-- TODO(media): Key art or a current Aurelion-build capture. Never the April 2026 demo. -->
+        <!-- TODO(media): Key art or a current-build capture. -->
         <CoverImage class="hero-cover" priority sizes="(min-width: 48rem) 370px, 76vw" />
       </div>
     </section>
@@ -115,7 +115,6 @@ const jsonLd = {
       <div class="site-shell stack">
         <h2 id="status-heading" class="section-title">{home.status.title}</h2>
         <p class="lede">{home.status.body}</p>
-        <p class="lede">{home.status.demo}</p>
         <a class="btn btn-primary" href={steamUrl("status")} target="_blank" rel="noopener noreferrer">
           {home.status.cta}<span class="sr-only"> (opens in a new tab)</span>
         </a>

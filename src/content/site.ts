@@ -127,8 +127,7 @@ export const home = {
   },
   status: {
     title: "Where development stands",
-    body: "Sovereign Call: Origins is in active development. Current focus is the campaign, starting with its first level. There's no gameplay footage on this site yet. As parts of the current build are ready, we'll share images from it here first. Nothing on this site comes from the old demo.",
-    demo: "The demo released in April 2026 is an early prototype from an earlier iteration of the game and is not representative of the current game.",
+    body: "Sovereign Call: Origins is in active development. Current focus is the campaign, starting with its first level. There's no gameplay footage on this site yet. As parts of the current build are ready, we'll share images from it here first.",
     cta: "Wishlist on Steam",
   },
   email: {
@@ -204,7 +203,7 @@ export const press = {
       "Tarrik Walcur fights for the imperial Dominion, an empire of bronze, oxblood and amber. Selene Veyne fights for the technologically advanced Reformation, a world of navy, slate and blue-white precision. Players control both of them, one at a time, as their stories cross on opposite sides of the same conflict.",
       "Each protagonist fights their own way: Tarrik guards and counters; Selene relies on precision and deflection. Combat is built around Echo, the game's signature resource, with classes, specializations and progression without grind. Lyessa fights alongside Tarrik; Tharne and Lyric fight alongside Selene. Relationships carry consequences, and decisions change who stands with you. Beneath the war, an organic horror called the Eclipse spreads its violet corruption, threatening Dominion and Reformation alike.",
       "Sovereign Call is an original IP adapted from the novels of Michael Vaylin Keyes, the pen name of developer Matthew Snodgrass. Four novels have been developed, and Origins alone runs to roughly 196,000 words.",
-      "The game is in active development. Current work focuses on the Aurelion mission. The demo released in April 2026 is an early prototype from an earlier iteration and is not representative of the current game.",
+      "The game is in active development. Current focus is the campaign, starting with its first level.",
     ],
   },
   history: {
@@ -219,7 +218,6 @@ export const press = {
       pngLabel: "Sovereign Call emblem, PNG",
       svgLabel: "Sovereign Call emblem, SVG",
     },
-    note: "Please don't use footage or screenshots from the April 2026 demo; it's an early prototype and not representative of the current game.",
     logoPack: {
       zip: "/press/logo-pack/logo-pack.zip",
       files: [
@@ -266,7 +264,7 @@ export const press = {
     },
     items: [
       "Key art (no text, plus a version with the logo). TODO(copy): [LINK: TBD]",
-      "Screenshots (current Aurelion build only, 1920×1080+). TODO(copy): [LINK: TBD. Available once captured]",
+      "Screenshots (current build, 1920×1080+). TODO(copy): [LINK: TBD. Available once captured]",
       "Trailer (downloadable MP4). TODO(copy): [LINK: TBD. Once a current-build trailer exists]",
       "Novel cover. TODO(copy): [LINK: TBD]",
       "Developer photo. TODO(copy): [LINK: TBD. Only if Matthew wants one public]",
