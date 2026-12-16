@@ -5,7 +5,8 @@
  * Paste ONE value here: the numeric form id, or the full form action URL
  * from Kit's HTML embed (action="https://app.kit.com/forms/123/subscriptions").
  *
- * Leave this empty until then. The signup form stays visible and disabled.
+ * Leave this empty until then. The homepage sign-up box stays hidden.
+ * A valid id or action URL renders the form again.
  *
  * After pasting it, in the Kit form settings:
  * - Turn on the confirmation email (double opt-in).

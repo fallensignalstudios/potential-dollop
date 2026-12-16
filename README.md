@@ -54,7 +54,7 @@ Paste either the numeric form id (`1234567`) or the full action URL from Kit’s
 
 `https://app.kit.com/forms/1234567/subscriptions`
 
-Until that value is set, the form renders and the submit button stays disabled.
+Until that value is set, the homepage sign-up box is hidden, including the disconnected TODO note. Paste a valid id or action URL and the form renders again.
 
 In the Kit form settings, after the account exists:
 
@@ -77,7 +77,7 @@ Visible on the site, all defined in `src/content/site.ts`:
 Also still open:
 
 - `src/config.ts` Kit form action.
-- Homepage hero still uses the novel cover. An HTML comment marks it for key art or a current Aurelion-build capture. Do not use the April 2026 demo.
+- Homepage hero still uses the novel cover. An HTML comment marks it for key art or a current-build capture.
 
 ## Pages
 
@@ -90,7 +90,7 @@ Also still open:
 | `/thanks` | Confirm-your-inbox, plus a wishlist button. `noindex`, and left out of the sitemap. |
 | `/404` | Branded, links home and to Steam. |
 
-Wishlist links go to Steam app `4032180` with `utm_source=website&utm_medium=owned&utm_campaign=site` and a placement in `utm_content` (`hero`, `status`, `footer_cta`, `nav`, `book_intro`, `book_game`, `press`, `thanks`). The branded 404 also uses `404`. The `/links` Wishlist button is the exception: it uses `https://store.steampowered.com/app/4032180/?utm_source=tiktok&utm_medium=social&utm_campaign=playtest1&utm_content=links_page`. There is no link to the legacy demo. Footer socials are TikTok, Instagram, and Discord. Discord invites are tracked by placement and must not be swapped: the footer and homepage use `https://discord.gg/PE6xrqw6aP`, `/links` uses `https://discord.gg/Gqt3wVcYsc` for “Join the Discord” and `https://discord.gg/73Pbga3rWb` for “Sign up for the playtest”, and the press kit uses `https://discord.gg/6QAa6qaa5G`. The playtest invite appears only on `/links`. Its label stays “Sign up for the playtest”, with no end date, deadline, playtest number, or logic that hides the button.
+Wishlist links go to Steam app `4032180` with `utm_source=website&utm_medium=owned&utm_campaign=site` and a placement in `utm_content` (`hero`, `status`, `footer_cta`, `nav`, `book_intro`, `book_game`, `press`, `thanks`). The branded 404 also uses `404`. The `/links` Wishlist button is the exception: it uses `https://store.steampowered.com/app/4032180/?utm_source=tiktok&utm_medium=social&utm_campaign=playtest1&utm_content=links_page`. Footer socials are TikTok, Instagram, and Discord. Discord invites are tracked by placement and must not be swapped: the footer and homepage use `https://discord.gg/PE6xrqw6aP`, `/links` uses `https://discord.gg/Gqt3wVcYsc` for “Join the Discord” and `https://discord.gg/73Pbga3rWb` for “Sign up for the playtest”, and the press kit uses `https://discord.gg/6QAa6qaa5G`. The playtest invite appears only on `/links`. Its label stays “Sign up for the playtest”, with no end date, deadline, playtest number, or logic that hides the button.
 
 Author line, on `/` and `/book`:
 
