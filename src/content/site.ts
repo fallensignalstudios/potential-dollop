@@ -127,20 +127,21 @@ export const home = {
   },
   status: {
     title: "Where development stands",
-    body: "Sovereign Call: Origins is in active development. We're currently building the Aurelion mission, where Tarrik and Selene fight toward the same locked door from opposite sides of a war. There's no gameplay footage on this site yet. As parts of the current build are ready, we'll share images from it here first. Nothing on this site comes from the old demo.",
+    body: "Sovereign Call: Origins is in active development. Current focus is the campaign, starting with its first level. There's no gameplay footage on this site yet. As parts of the current build are ready, we'll share images from it here first. Nothing on this site comes from the old demo.",
     demo: "The demo released in April 2026 is an early prototype from an earlier iteration of the game and is not representative of the current game.",
     cta: "Wishlist on Steam",
   },
   email: {
     title: "Get development updates",
     blurb:
-      "Follow the build of Sovereign Call: Origins: progress on the Aurelion mission, new footage, and news when playtests open. We'll email you about once a month, and you can unsubscribe anytime.",
+      "Follow the build of Sovereign Call: Origins. Current focus is the campaign, starting with its first level. We'll share new footage and news when playtests open. We'll email you about once a month, and you can unsubscribe anytime.",
     label: "Email address",
     firstName: "First name (optional)",
     submit: "Sign up",
     finePrint:
       "By signing up you agree to receive email updates about Sovereign Call. We use Kit to send them. See our",
     privacyLabel: "Privacy Policy",
+    // Not rendered while the sign-up box is hidden. Kept so the note can return with the form.
     pending:
       "TODO: Kit form id is not connected yet. Signup opens when the action is pasted into src/config.ts.",
     source: "source-home",

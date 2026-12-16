@@ -54,7 +54,7 @@ Paste either the numeric form id (`1234567`) or the full action URL from Kit’s
 
 `https://app.kit.com/forms/1234567/subscriptions`
 
-Until that value is set, the form renders and the submit button stays disabled.
+Until that value is set, the homepage sign-up box is hidden, including the disconnected TODO note. Paste a valid id or action URL and the form renders again.
 
 In the Kit form settings, after the account exists:
 
