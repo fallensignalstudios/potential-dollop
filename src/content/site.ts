@@ -203,7 +203,7 @@ export const press = {
       "Tarrik Walcur fights for the imperial Dominion, an empire of bronze, oxblood and amber. Selene Veyne fights for the technologically advanced Reformation, a world of navy, slate and blue-white precision. Players control both of them, one at a time, as their stories cross on opposite sides of the same conflict.",
       "Each protagonist fights their own way: Tarrik guards and counters; Selene relies on precision and deflection. Combat is built around Echo, the game's signature resource, with classes, specializations and progression without grind. Lyessa fights alongside Tarrik; Tharne and Lyric fight alongside Selene. Relationships carry consequences, and decisions change who stands with you. Beneath the war, an organic horror called the Eclipse spreads its violet corruption, threatening Dominion and Reformation alike.",
       "Sovereign Call is an original IP adapted from the novels of Michael Vaylin Keyes, the pen name of developer Matthew Snodgrass. Four novels have been developed, and Origins alone runs to roughly 196,000 words.",
-      "The game is in active development. Current focus is the campaign, starting with its first level.",
+      "The game is in active development. Current focus is the Prologue and opening chapters of the campaign (through Chapter 5 of the novel).",
     ],
   },
   history: {
