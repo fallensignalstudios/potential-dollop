@@ -127,13 +127,13 @@ export const home = {
   },
   status: {
     title: "Where development stands",
-    body: "Sovereign Call: Origins is in active development. Current focus is the campaign, starting with its first level. There's no gameplay footage on this site yet. As parts of the current build are ready, we'll share images from it here first.",
+    body: "Sovereign Call: Origins is in active development. Current focus is the Prologue and opening chapters of the campaign (through Chapter 5 of the novel). There's no gameplay footage on this site yet. As parts of the current build are ready, we'll share images from it here first.",
     cta: "Wishlist on Steam",
   },
   email: {
     title: "Get development updates",
     blurb:
-      "Follow the build of Sovereign Call: Origins. Current focus is the campaign, starting with its first level. We'll share new footage and news when playtests open. We'll email you about once a month, and you can unsubscribe anytime.",
+      "Follow the build of Sovereign Call: Origins. Current focus is the Prologue and opening chapters of the campaign (through Chapter 5 of the novel). We'll share new footage and news when playtests open. We'll email you about once a month, and you can unsubscribe anytime.",
     label: "Email address",
     firstName: "First name (optional)",
     submit: "Sign up",
